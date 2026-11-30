@@ -8,11 +8,11 @@
     const dots = widget.querySelector("[data-reviews-dots]");
     if (!track || !prev || !next || !counter || !dots) return;
     const reviews = Array.from(track.querySelectorAll(".review-card"));
-    if (!totalReviews) return;
+    if (!reviews.length) return;
     let index = 0;
     let perView = 3;
     const getPerView = () => window.matchMedia("(max-width:600px)").matches ? 1 : window.matchMedia("(max-width:850px)").matches ? 2 : 3;
-    const totalReviews = totalReviews;
+    const totalReviews = reviews.length;
     const maxIndex = () => Math.max(0,totalReviews-perView);
     const render = () => {
       perView = getPerView();
