@@ -327,4 +327,4 @@ form{display:grid;gap:14px}label{font-weight:750;font-size:13px;color:var(--navy
 @media(max-width:560px){.training-cards{grid-template-columns:1fr}.training-card .card-body{min-height:0}}
 
 /* Ajuste de espacio interior del botón de fisioterapeutas en la home */
-.prof-banner .btn-white{padding-left:26px;padding-right:26px}
+.prof-banner .btn-white{padding-left:34px;padding-right:34px}
