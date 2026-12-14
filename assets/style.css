@@ -326,5 +326,5 @@ form{display:grid;gap:14px}label{font-weight:750;font-size:13px;color:var(--navy
 @media(max-width:900px){.training-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.training-cards{grid-template-columns:1fr}.training-card .card-body{min-height:0}}
 
-/* Centrar el texto del botón de fisioterapeutas en la home */
-.prof-banner .btn-white{justify-content:center;text-align:center}
+/* Restablecer los estilos del botón del banner, anulando los estilos globales del footer */
+.prof-banner .copy > a.btn-white{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;margin:0;font-size:14px;white-space:normal;text-align:center}
